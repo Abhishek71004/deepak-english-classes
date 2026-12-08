@@ -1,0 +1,4 @@
+import type { Metadata } from 'next'
+import { PublicShell } from '@/components/public-shell'
+export const metadata: Metadata = { title: 'Learning Resources' }
+export default function Page(){return <PublicShell><section className="py-24"><div className="mx-auto max-w-6xl px-5"><p className="section-kicker">Resources</p><h1 className="section-title">Learning resources</h1><div className="mt-12 grid gap-5 md:grid-cols-3">{[['Grammar reference','Build accuracy with clear rules and examples.'],['Vocabulary practice','Strengthen useful words in daily contexts.'],['Speaking prompts','Use guided prompts for confident practice.']].map(([a,b])=><article key={a} className="rounded-[28px] border border-slate-200 p-7"><h2 className="text-xl font-bold text-[#183b32]">{a}</h2><p className="mt-3 leading-7 text-slate-600">{b}</p><span className="mt-6 block text-sm font-bold text-[#b68a35]">Coming soon</span></article>)}</div></div></section></PublicShell>}
